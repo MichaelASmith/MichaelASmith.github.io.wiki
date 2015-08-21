@@ -1,1 +1,1 @@
-Welcome to the MichaelASmith.github.io wiki!
+![cutlery](https://pixabay.com/p-44057/?no_redirect)
